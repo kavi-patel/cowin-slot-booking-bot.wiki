@@ -1,0 +1,18 @@
+Welcome to the cowin-slot-booking-bot wiki!
+
+# **BY USING THIS EXTENSION YOU AGREE TO FOLLOWING TERMS. IF YOU DO NOT AGREE TO THESE TERMS, PLEASE DO NOT USE IT**
+
+
+* This extension is not for commercial use. A lot of similar scripts are run by programmers to ensure quick slot booking. To avoid this privilege bias, I 
+  have developed this easy, user friendly extension.
+* This extension is created as a hobby and I have published it thinking that it could be helpful to everyone.
+* The extension does not collect or store user's personal information in any form. As the extension is OSS (Open Source Software), this fact can be 
+  verified.
+* The extension does not directly use any of the COWIN APIs. It just speeds up the vaccine slot booking process by autofilling the possible inputs and 
+  simulating clicks automatically on different buttons.
+* This extension should not be used to book vaccine slots for others by charging money.
+* If you are asked to pay money in exchange of any older or newer version of this extension, kindly refrain from paying. Please write to me at 
+  [https://t.me/kavipatel](https://t.me/kavipatel) in such cases.
+* I have been working on this piece of free software in my leisure time - while you can ask for help or guidance through the different channels available 
+  or suggest new features to be added - I am not obligated to fulfil it and you should understand that.
+* I do not intend to harm, hurt any one in any form - emotional or physical.
